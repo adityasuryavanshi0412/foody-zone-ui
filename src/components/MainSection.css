@@ -1,0 +1,21 @@
+.mainContainer {
+  width: 100%;
+  min-height: calc(100vh - 150px);
+  background-image: url("../public/bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 50px 10px;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 600px) {
+  .mainContainer {
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    justify-content: start;
+  }
+}

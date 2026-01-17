@@ -1,0 +1,46 @@
+.navBar {
+  background-color: #323334;
+  padding: 20px;
+  height: 150px;
+}
+.topNav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 20px 0px;
+}
+
+.rightNav input {
+  border: 2px solid red;
+  color: white;
+  background-color: transparent;
+  padding: 7px;
+}
+
+.bottomNav {
+  margin: 20px 0px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.bottomNav button {
+  background-color: rgb(255, 0, 0);
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  transition: 0.3s background ease-out;
+}
+.bottomNav button:hover {
+  background-color: rgb(255, 85, 85);
+  transition: 0.4s background ease-in;
+}
+@media screen and (max-width: 600px) {
+  .navBar {
+    height: 200px;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}
